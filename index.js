@@ -22,9 +22,7 @@ app.get("/", (req, res) => {
 });
 
 mongoose
-  .connect(
-    "mongodb+srv://akashpatel56343_db_user:HlaLtnMyHDfRllFE@backend-curd.rawgjrd.mongodb.net/?appName=Backend-CURD"
-  )
+  .connect("")
   .then(() => {
     console.log("Connected to database!");
     app.listen(3000, () => {
